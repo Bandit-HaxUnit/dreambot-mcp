@@ -1,0 +1,1465 @@
+{
+  "name": "dreambot-javadocs",
+  "version": "1.0.0",
+  "description": "DreamBot Java API docs",
+  "files": [
+    {
+      "path": "dreambot/Food.md"
+    },
+    {
+      "path": "dreambot/ActionMode.md"
+    },
+    {
+      "path": "dreambot/ClientLayout.md"
+    },
+    {
+      "path": "dreambot/GameState.md"
+    },
+    {
+      "path": "dreambot/CombatRequirement.md"
+    },
+    {
+      "path": "dreambot/ConditionalRequirement.md"
+    },
+    {
+      "path": "dreambot/FavourRequirement.md"
+    },
+    {
+      "path": "dreambot/LocationRequirement.md"
+    },
+    {
+      "path": "dreambot/QuestPointRequirement.md"
+    },
+    {
+      "path": "dreambot/QuestRequirement.md"
+    },
+    {
+      "path": "dreambot/Requirement.md"
+    },
+    {
+      "path": "dreambot/SkillRequirement.md"
+    },
+    {
+      "path": "dreambot/SkillTotalRequirement.md"
+    },
+    {
+      "path": "dreambot/DBKeyEvent.md"
+    },
+    {
+      "path": "dreambot/Key.md"
+    },
+    {
+      "path": "dreambot/AbstractKeyEvent.md"
+    },
+    {
+      "path": "dreambot/KeyEventGenerator.md"
+    },
+    {
+      "path": "dreambot/KeyLocation.md"
+    },
+    {
+      "path": "dreambot/KeyboardEvent.md"
+    },
+    {
+      "path": "dreambot/AbstractKeyEvent.md"
+    },
+    {
+      "path": "dreambot/HoldKey.md"
+    },
+    {
+      "path": "dreambot/PressKey.md"
+    },
+    {
+      "path": "dreambot/ReleaseKey.md"
+    },
+    {
+      "path": "dreambot/TypeKey.md"
+    },
+    {
+      "path": "dreambot/DBMouseEvent.md"
+    },
+    {
+      "path": "dreambot/DBMouseWheelEvent.md"
+    },
+    {
+      "path": "dreambot/AbstractMouseEvent.md"
+    },
+    {
+      "path": "dreambot/MouseButton.md"
+    },
+    {
+      "path": "dreambot/ClickEvent.md"
+    },
+    {
+      "path": "dreambot/ClickMode.md"
+    },
+    {
+      "path": "dreambot/ClickEvent.md"
+    },
+    {
+      "path": "dreambot/MouseEvent.md"
+    },
+    {
+      "path": "dreambot/MoveEvent.md"
+    },
+    {
+      "path": "dreambot/WheelMode.md"
+    },
+    {
+      "path": "dreambot/WheelEvent.md"
+    },
+    {
+      "path": "dreambot/WheelMode.md"
+    },
+    {
+      "path": "dreambot/AbstractMouseEvent.md"
+    },
+    {
+      "path": "dreambot/MouseButton.md"
+    },
+    {
+      "path": "dreambot/MouseEvent.md"
+    },
+    {
+      "path": "dreambot/MouseEventGenerator.md"
+    },
+    {
+      "path": "dreambot/MouseMode.md"
+    },
+    {
+      "path": "dreambot/WheelMode.md"
+    },
+    {
+      "path": "dreambot/AbstractMouseEvent.md"
+    },
+    {
+      "path": "dreambot/AbstractMouseDestination.md"
+    },
+    {
+      "path": "dreambot/MouseButton.md"
+    },
+    {
+      "path": "dreambot/WheelMode.md"
+    },
+    {
+      "path": "dreambot/AbstractMouseEvent.md"
+    },
+    {
+      "path": "dreambot/ClickEvent.md"
+    },
+    {
+      "path": "dreambot/EnterEvent.md"
+    },
+    {
+      "path": "dreambot/MoveEvent.md"
+    },
+    {
+      "path": "dreambot/PressEvent.md"
+    },
+    {
+      "path": "dreambot/ReleaseEvent.md"
+    },
+    {
+      "path": "dreambot/MouseVector.md"
+    },
+    {
+      "path": "dreambot/Vector.md"
+    },
+    {
+      "path": "dreambot/InteractionEvent.md"
+    },
+    {
+      "path": "dreambot/InteractionSetting.md"
+    },
+    {
+      "path": "dreambot/AbstractEvent.md"
+    },
+    {
+      "path": "dreambot/KeyboardProfile.md"
+    },
+    {
+      "path": "dreambot/KeyboardTypingAlgorithm.md"
+    },
+    {
+      "path": "dreambot/StandardKeyboardAlgorithm.md"
+    },
+    {
+      "path": "dreambot/MouseAlgorithm.md"
+    },
+    {
+      "path": "dreambot/MouseMovementAlgorithm.md"
+    },
+    {
+      "path": "dreambot/MouseProfile.md"
+    },
+    {
+      "path": "dreambot/StandardMouseAlgorithm.md"
+    },
+    {
+      "path": "dreambot/EntityDestination.md"
+    },
+    {
+      "path": "dreambot/MiniMapTileDestination.md"
+    },
+    {
+      "path": "dreambot/PointDestination.md"
+    },
+    {
+      "path": "dreambot/TileDestination.md"
+    },
+    {
+      "path": "dreambot/AreaDestination.md"
+    },
+    {
+      "path": "dreambot/PolygonDestination.md"
+    },
+    {
+      "path": "dreambot/RectangleDestination.md"
+    },
+    {
+      "path": "dreambot/ShapeDestination.md"
+    },
+    {
+      "path": "dreambot/AbstractMouseDestination.md"
+    },
+    {
+      "path": "dreambot/Keyboard.md"
+    },
+    {
+      "path": "dreambot/Mouse.md"
+    },
+    {
+      "path": "dreambot/RectangleDestination.md"
+    },
+    {
+      "path": "dreambot/Bond.md"
+    },
+    {
+      "path": "dreambot/ClanChat.md"
+    },
+    {
+      "path": "dreambot/Rank.md"
+    },
+    {
+      "path": "dreambot/ClanChatMember.md"
+    },
+    {
+      "path": "dreambot/ClanChatTab.md"
+    },
+    {
+      "path": "dreambot/Clan.md"
+    },
+    {
+      "path": "dreambot/ClanMember.md"
+    },
+    {
+      "path": "dreambot/Clan.md"
+    },
+    {
+      "path": "dreambot/Rank.md"
+    },
+    {
+      "path": "dreambot/ClanMember.md"
+    },
+    {
+      "path": "dreambot/ClanMemberHandler.md"
+    },
+    {
+      "path": "dreambot/ClanChat.md"
+    },
+    {
+      "path": "dreambot/ClanChatMember.md"
+    },
+    {
+      "path": "dreambot/Combat.md"
+    },
+    {
+      "path": "dreambot/CombatStyle.md"
+    },
+    {
+      "path": "dreambot/ItemContainer.md"
+    },
+    {
+      "path": "dreambot/ItemContainerId.md"
+    },
+    {
+      "path": "dreambot/ItemContainers.md"
+    },
+    {
+      "path": "dreambot/Bank.md"
+    },
+    {
+      "path": "dreambot/BankLocation.md"
+    },
+    {
+      "path": "dreambot/BankMode.md"
+    },
+    {
+      "path": "dreambot/BankQuantitySelection.md"
+    },
+    {
+      "path": "dreambot/BankScroll.md"
+    },
+    {
+      "path": "dreambot/BankTab.md"
+    },
+    {
+      "path": "dreambot/BankType.md"
+    },
+    {
+      "path": "dreambot/Equipment.md"
+    },
+    {
+      "path": "dreambot/EquipmentSlot.md"
+    },
+    {
+      "path": "dreambot/ContainerType.md"
+    },
+    {
+      "path": "dreambot/DropPattern.md"
+    },
+    {
+      "path": "dreambot/Inventory.md"
+    },
+    {
+      "path": "dreambot/Shop.md"
+    },
+    {
+      "path": "dreambot/StandardDropPattern.md"
+    },
+    {
+      "path": "dreambot/RuneScriptEvent.md"
+    },
+    {
+      "path": "dreambot/ScriptId.md"
+    },
+    {
+      "path": "dreambot/VarClientInt.md"
+    },
+    {
+      "path": "dreambot/VarClientString.md"
+    },
+    {
+      "path": "dreambot/DepositBox.md"
+    },
+    {
+      "path": "dreambot/Dialogues.md"
+    },
+    {
+      "path": "dreambot/ArdougneDiary.md"
+    },
+    {
+      "path": "dreambot/DesertDiary.md"
+    },
+    {
+      "path": "dreambot/Diaries.md"
+    },
+    {
+      "path": "dreambot/Diary.md"
+    },
+    {
+      "path": "dreambot/FaladorDiary.md"
+    },
+    {
+      "path": "dreambot/FremennikDiary.md"
+    },
+    {
+      "path": "dreambot/KandarinDiary.md"
+    },
+    {
+      "path": "dreambot/KaramjaDiary.md"
+    },
+    {
+      "path": "dreambot/KourendKebosDiary.md"
+    },
+    {
+      "path": "dreambot/LumbridgeDraynorDiary.md"
+    },
+    {
+      "path": "dreambot/MorytaniaDiary.md"
+    },
+    {
+      "path": "dreambot/VarrockDiary.md"
+    },
+    {
+      "path": "dreambot/WesternProvincesDiary.md"
+    },
+    {
+      "path": "dreambot/WildernessDiary.md"
+    },
+    {
+      "path": "dreambot/AnyRequirement.md"
+    },
+    {
+      "path": "dreambot/CombatRequirement.md"
+    },
+    {
+      "path": "dreambot/CombinedSkillRequirement.md"
+    },
+    {
+      "path": "dreambot/House.md"
+    },
+    {
+      "path": "dreambot/FavourRequirement.md"
+    },
+    {
+      "path": "dreambot/QuestPointRequirement.md"
+    },
+    {
+      "path": "dreambot/QuestRequirement.md"
+    },
+    {
+      "path": "dreambot/SkillRequirement.md"
+    },
+    {
+      "path": "dreambot/DiaryRequirement.md"
+    },
+    {
+      "path": "dreambot/Requirement.md"
+    },
+    {
+      "path": "dreambot/Emote.md"
+    },
+    {
+      "path": "dreambot/Emotes.md"
+    },
+    {
+      "path": "dreambot/KeyboardEvent.md"
+    },
+    {
+      "path": "dreambot/CameraType.md"
+    },
+    {
+      "path": "dreambot/CameraEvent.md"
+    },
+    {
+      "path": "dreambot/KeyboardEvent.md"
+    },
+    {
+      "path": "dreambot/FairyLocation.md"
+    },
+    {
+      "path": "dreambot/FairyRings.md"
+    },
+    {
+      "path": "dreambot/House.md"
+    },
+    {
+      "path": "dreambot/ActionFilter.md"
+    },
+    {
+      "path": "dreambot/AreaFilter.md"
+    },
+    {
+      "path": "dreambot/EntityFilter.md"
+    },
+    {
+      "path": "dreambot/IdFilter.md"
+    },
+    {
+      "path": "dreambot/ItemFilter.md"
+    },
+    {
+      "path": "dreambot/NameFilter.md"
+    },
+    {
+      "path": "dreambot/Entity.md"
+    },
+    {
+      "path": "dreambot/Identifiable.md"
+    },
+    {
+      "path": "dreambot/Locatable.md"
+    },
+    {
+      "path": "dreambot/Item.md"
+    },
+    {
+      "path": "dreambot/Filter.md"
+    },
+    {
+      "path": "dreambot/Friend.md"
+    },
+    {
+      "path": "dreambot/FriendHandler.md"
+    },
+    {
+      "path": "dreambot/Friends.md"
+    },
+    {
+      "path": "dreambot/NameProvider.md"
+    },
+    {
+      "path": "dreambot/NameProviderHandler.md"
+    },
+    {
+      "path": "dreambot/SocialHandler.md"
+    },
+    {
+      "path": "dreambot/GrandExchange.md"
+    },
+    {
+      "path": "dreambot/GrandExchangeItem.md"
+    },
+    {
+      "path": "dreambot/LivePrices.md"
+    },
+    {
+      "path": "dreambot/Status.md"
+    },
+    {
+      "path": "dreambot/HintArrow.md"
+    },
+    {
+      "path": "dreambot/HintArrowType.md"
+    },
+    {
+      "path": "dreambot/Hotkey.md"
+    },
+    {
+      "path": "dreambot/NPCAttackOption.md"
+    },
+    {
+      "path": "dreambot/PlayerAttackOption.md"
+    },
+    {
+      "path": "dreambot/TabKey.md"
+    },
+    {
+      "path": "dreambot/IgnoredProvider.md"
+    },
+    {
+      "path": "dreambot/CrosshairState.md"
+    },
+    {
+      "path": "dreambot/MouseSetting.md"
+    },
+    {
+      "path": "dreambot/Hand.md"
+    },
+    {
+      "path": "dreambot/MouseSettings.md"
+    },
+    {
+      "path": "dreambot/MouseTiming.md"
+    },
+    {
+      "path": "dreambot/MouseTracker.md"
+    },
+    {
+      "path": "dreambot/Keyboard.md"
+    },
+    {
+      "path": "dreambot/Camera.md"
+    },
+    {
+      "path": "dreambot/CameraMode.md"
+    },
+    {
+      "path": "dreambot/Keyboard.md"
+    },
+    {
+      "path": "dreambot/MouseKeys.md"
+    },
+    {
+      "path": "dreambot/GameObjects.md"
+    },
+    {
+      "path": "dreambot/GraphicsObjects.md"
+    },
+    {
+      "path": "dreambot/NPCs.md"
+    },
+    {
+      "path": "dreambot/Players.md"
+    },
+    {
+      "path": "dreambot/Projectiles.md"
+    },
+    {
+      "path": "dreambot/Entity.md"
+    },
+    {
+      "path": "dreambot/NPC.md"
+    },
+    {
+      "path": "dreambot/GroundItems.md"
+    },
+    {
+      "path": "dreambot/LoginStage.md"
+    },
+    {
+      "path": "dreambot/LoginStats.md"
+    },
+    {
+      "path": "dreambot/LoginUtility.md"
+    },
+    {
+      "path": "dreambot/Rune.md"
+    },
+    {
+      "path": "dreambot/Ancient.md"
+    },
+    {
+      "path": "dreambot/Arceus.md"
+    },
+    {
+      "path": "dreambot/Arceuus.md"
+    },
+    {
+      "path": "dreambot/Lunar.md"
+    },
+    {
+      "path": "dreambot/Magic.md"
+    },
+    {
+      "path": "dreambot/Normal.md"
+    },
+    {
+      "path": "dreambot/Spell.md"
+    },
+    {
+      "path": "dreambot/Spellbook.md"
+    },
+    {
+      "path": "dreambot/Area.md"
+    },
+    {
+      "path": "dreambot/Map.md"
+    },
+    {
+      "path": "dreambot/Tile.md"
+    },
+    {
+      "path": "dreambot/Minigame.md"
+    },
+    {
+      "path": "dreambot/MinigameTeleports.md"
+    },
+    {
+      "path": "dreambot/Animations.md"
+    },
+    {
+      "path": "dreambot/Calculations.md"
+    },
+    {
+      "path": "dreambot/ForumRank.md"
+    },
+    {
+      "path": "dreambot/ForumUser.md"
+    },
+    {
+      "path": "dreambot/MethodProvider.md"
+    },
+    {
+      "path": "dreambot/RSLoginResponse.md"
+    },
+    {
+      "path": "dreambot/Randoms.md"
+    },
+    {
+      "path": "dreambot/ViewportTools.md"
+    },
+    {
+      "path": "dreambot/Sleepable.md"
+    },
+    {
+      "path": "dreambot/Prayer.md"
+    },
+    {
+      "path": "dreambot/Prayers.md"
+    },
+    {
+      "path": "dreambot/FreeQuest.md"
+    },
+    {
+      "path": "dreambot/MiniQuest.md"
+    },
+    {
+      "path": "dreambot/PaidQuest.md"
+    },
+    {
+      "path": "dreambot/State.md"
+    },
+    {
+      "path": "dreambot/Type.md"
+    },
+    {
+      "path": "dreambot/Quest.md"
+    },
+    {
+      "path": "dreambot/QuestRequirement.md"
+    },
+    {
+      "path": "dreambot/Requirement.md"
+    },
+    {
+      "path": "dreambot/SkillReq.md"
+    },
+    {
+      "path": "dreambot/SkillRequirement.md"
+    },
+    {
+      "path": "dreambot/Quests.md"
+    },
+    {
+      "path": "dreambot/PlayerSettings.md"
+    },
+    {
+      "path": "dreambot/Varcs.md"
+    },
+    {
+      "path": "dreambot/VarBit.md"
+    },
+    {
+      "path": "dreambot/VarPlayer.md"
+    },
+    {
+      "path": "dreambot/Skill.md"
+    },
+    {
+      "path": "dreambot/SkillTracker.md"
+    },
+    {
+      "path": "dreambot/Skills.md"
+    },
+    {
+      "path": "dreambot/Tab.md"
+    },
+    {
+      "path": "dreambot/Tabs.md"
+    },
+    {
+      "path": "dreambot/Trade.md"
+    },
+    {
+      "path": "dreambot/TradeUser.md"
+    },
+    {
+      "path": "dreambot/Walking.md"
+    },
+    {
+      "path": "dreambot/Type.md"
+    },
+    {
+      "path": "dreambot/TileObstacle.md"
+    },
+    {
+      "path": "dreambot/GlobalPath.md"
+    },
+    {
+      "path": "dreambot/LocalPath.md"
+    },
+    {
+      "path": "dreambot/AbstractWebNode.md"
+    },
+    {
+      "path": "dreambot/Locatable.md"
+    },
+    {
+      "path": "dreambot/AbstractPath.md"
+    },
+    {
+      "path": "dreambot/PathDirection.md"
+    },
+    {
+      "path": "dreambot/TileFlags.md"
+    },
+    {
+      "path": "dreambot/TileMap.md"
+    },
+    {
+      "path": "dreambot/AbsoluteHeuristic.md"
+    },
+    {
+      "path": "dreambot/Heuristic.md"
+    },
+    {
+      "path": "dreambot/LocalPathFinder.md"
+    },
+    {
+      "path": "dreambot/PathNode.md"
+    },
+    {
+      "path": "dreambot/ClimbableObstacleBuilder.md"
+    },
+    {
+      "path": "dreambot/ClimbableObstacle.md"
+    },
+    {
+      "path": "dreambot/DestructableObstacleBuilder.md"
+    },
+    {
+      "path": "dreambot/DestructableObstacle.md"
+    },
+    {
+      "path": "dreambot/PassableObstacleBuilder.md"
+    },
+    {
+      "path": "dreambot/PassableObstacle.md"
+    },
+    {
+      "path": "dreambot/SOSDoor.md"
+    },
+    {
+      "path": "dreambot/TeleportObstacle.md"
+    },
+    {
+      "path": "dreambot/PathObstacle.md"
+    },
+    {
+      "path": "dreambot/PathFinder.md"
+    },
+    {
+      "path": "dreambot/LocalPathFinder.md"
+    },
+    {
+      "path": "dreambot/Locatable.md"
+    },
+    {
+      "path": "dreambot/WebFinder.md"
+    },
+    {
+      "path": "dreambot/WebPathNode.md"
+    },
+    {
+      "path": "dreambot/WebPathQueryBuilder.md"
+    },
+    {
+      "path": "dreambot/WebPathQuery.md"
+    },
+    {
+      "path": "dreambot/WebPathResponseBuilder.md"
+    },
+    {
+      "path": "dreambot/WebPathResponse.md"
+    },
+    {
+      "path": "dreambot/WebNodeBuilder.md"
+    },
+    {
+      "path": "dreambot/WebPathResponse.md"
+    },
+    {
+      "path": "dreambot/RequiredItemBuilder.md"
+    },
+    {
+      "path": "dreambot/RequiredItem.md"
+    },
+    {
+      "path": "dreambot/AgilityWebNode.md"
+    },
+    {
+      "path": "dreambot/BankWebNode.md"
+    },
+    {
+      "path": "dreambot/BasicWebNode.md"
+    },
+    {
+      "path": "dreambot/EntranceWebNode.md"
+    },
+    {
+      "path": "dreambot/TollWebNode.md"
+    },
+    {
+      "path": "dreambot/CharterWebNode.md"
+    },
+    {
+      "path": "dreambot/ConditionalLocation.md"
+    },
+    {
+      "path": "dreambot/FairyRingWebNode.md"
+    },
+    {
+      "path": "dreambot/GnomeGliderWebNode.md"
+    },
+    {
+      "path": "dreambot/MagicCarpetWebNode.md"
+    },
+    {
+      "path": "dreambot/MountainGuideWebNode.md"
+    },
+    {
+      "path": "dreambot/PathAwareWebNode.md"
+    },
+    {
+      "path": "dreambot/QuetzalWebNode.md"
+    },
+    {
+      "path": "dreambot/SelfConnectingWebNode.md"
+    },
+    {
+      "path": "dreambot/ShipWebNode.md"
+    },
+    {
+      "path": "dreambot/SpiritTreeWebNode.md"
+    },
+    {
+      "path": "dreambot/ItemTeleport.md"
+    },
+    {
+      "path": "dreambot/MagicTeleport.md"
+    },
+    {
+      "path": "dreambot/Teleport.md"
+    },
+    {
+      "path": "dreambot/TeleportSettings.md"
+    },
+    {
+      "path": "dreambot/TeleportWebNode.md"
+    },
+    {
+      "path": "dreambot/HousePortal.md"
+    },
+    {
+      "path": "dreambot/JewelryBox.md"
+    },
+    {
+      "path": "dreambot/AbstractWebNode.md"
+    },
+    {
+      "path": "dreambot/CustomWebPath.md"
+    },
+    {
+      "path": "dreambot/WebNodeType.md"
+    },
+    {
+      "path": "dreambot/ItemProcessing.md"
+    },
+    {
+      "path": "dreambot/Smithing.md"
+    },
+    {
+      "path": "dreambot/Widget.md"
+    },
+    {
+      "path": "dreambot/Widgets.md"
+    },
+    {
+      "path": "dreambot/WidgetChild.md"
+    },
+    {
+      "path": "dreambot/Location.md"
+    },
+    {
+      "path": "dreambot/WorldBuilder.md"
+    },
+    {
+      "path": "dreambot/World.md"
+    },
+    {
+      "path": "dreambot/WorldType.md"
+    },
+    {
+      "path": "dreambot/Worlds.md"
+    },
+    {
+      "path": "dreambot/JSocket.md"
+    },
+    {
+      "path": "dreambot/WorldHopper.md"
+    },
+    {
+      "path": "dreambot/Client.md"
+    },
+    {
+      "path": "dreambot/SettingsTab.md"
+    },
+    {
+      "path": "dreambot/ClientSettings.md"
+    },
+    {
+      "path": "dreambot/BankPinConfirmSolver.md"
+    },
+    {
+      "path": "dreambot/BankPinSolver.md"
+    },
+    {
+      "path": "dreambot/BreakSolver.md"
+    },
+    {
+      "path": "dreambot/DeathsDoor.md"
+    },
+    {
+      "path": "dreambot/DismissBankNotificationTutorial.md"
+    },
+    {
+      "path": "dreambot/DismissBankTutorial.md"
+    },
+    {
+      "path": "dreambot/DismissSolver.md"
+    },
+    {
+      "path": "dreambot/GameLayoutSolver.md"
+    },
+    {
+      "path": "dreambot/GenieSolver.md"
+    },
+    {
+      "path": "dreambot/LoginSolver.md"
+    },
+    {
+      "path": "dreambot/RandomEvent.md"
+    },
+    {
+      "path": "dreambot/State.md"
+    },
+    {
+      "path": "dreambot/RandomManager.md"
+    },
+    {
+      "path": "dreambot/RandomSolver.md"
+    },
+    {
+      "path": "dreambot/RoofDisabler.md"
+    },
+    {
+      "path": "dreambot/WelcomeScreenSolver.md"
+    },
+    {
+      "path": "dreambot/ActionEvent.md"
+    },
+    {
+      "path": "dreambot/BankItemEvent.md"
+    },
+    {
+      "path": "dreambot/BreakEvent.md"
+    },
+    {
+      "path": "dreambot/EntitySpawnEvent.md"
+    },
+    {
+      "path": "dreambot/EquipmentItemEvent.md"
+    },
+    {
+      "path": "dreambot/ExperienceEvent.md"
+    },
+    {
+      "path": "dreambot/GameObjectSpawnEvent.md"
+    },
+    {
+      "path": "dreambot/GameStateEvent.md"
+    },
+    {
+      "path": "dreambot/GroundItemSpawnEvent.md"
+    },
+    {
+      "path": "dreambot/HitSplatEvent.md"
+    },
+    {
+      "path": "dreambot/HumanMouseEvent.md"
+    },
+    {
+      "path": "dreambot/InventoryItemEvent.md"
+    },
+    {
+      "path": "dreambot/LoadingStateEvent.md"
+    },
+    {
+      "path": "dreambot/LoginResponseEvent.md"
+    },
+    {
+      "path": "dreambot/LoginStageEvent.md"
+    },
+    {
+      "path": "dreambot/LootBagItemEvent.md"
+    },
+    {
+      "path": "dreambot/MenuAddedEvent.md"
+    },
+    {
+      "path": "dreambot/MessageEvent.md"
+    },
+    {
+      "path": "dreambot/NpcAnimationEvent.md"
+    },
+    {
+      "path": "dreambot/PaintEvent.md"
+    },
+    {
+      "path": "dreambot/PlayerAnimationEvent.md"
+    },
+    {
+      "path": "dreambot/ProjectileSpawnEvent.md"
+    },
+    {
+      "path": "dreambot/ProjectileTargetEvent.md"
+    },
+    {
+      "path": "dreambot/RSCanvasFocusEvent.md"
+    },
+    {
+      "path": "dreambot/RSCanvasKeyboardEvent.md"
+    },
+    {
+      "path": "dreambot/RSCanvasMouseEvent.md"
+    },
+    {
+      "path": "dreambot/RegionLoadEvent.md"
+    },
+    {
+      "path": "dreambot/ScriptPrefiredEvent.md"
+    },
+    {
+      "path": "dreambot/ServerTickEvent.md"
+    },
+    {
+      "path": "dreambot/SpawnEvent.md"
+    },
+    {
+      "path": "dreambot/SpotAnimationEvent.md"
+    },
+    {
+      "path": "dreambot/TickEvent.md"
+    },
+    {
+      "path": "dreambot/VarBitEvent.md"
+    },
+    {
+      "path": "dreambot/VarpEvent.md"
+    },
+    {
+      "path": "dreambot/WidgetDecodedEvent.md"
+    },
+    {
+      "path": "dreambot/ScriptEvent.md"
+    },
+    {
+      "path": "dreambot/AbstractScript.md"
+    },
+    {
+      "path": "dreambot/Branch.md"
+    },
+    {
+      "path": "dreambot/Leaf.md"
+    },
+    {
+      "path": "dreambot/Root.md"
+    },
+    {
+      "path": "dreambot/TreeScript.md"
+    },
+    {
+      "path": "dreambot/Loggable.md"
+    },
+    {
+      "path": "dreambot/Sleepable.md"
+    },
+    {
+      "path": "dreambot/TaskScript.md"
+    },
+    {
+      "path": "dreambot/ActionListener.md"
+    },
+    {
+      "path": "dreambot/AnimationListener.md"
+    },
+    {
+      "path": "dreambot/BreakListener.md"
+    },
+    {
+      "path": "dreambot/ChatListener.md"
+    },
+    {
+      "path": "dreambot/ExperienceListener.md"
+    },
+    {
+      "path": "dreambot/GameStateListener.md"
+    },
+    {
+      "path": "dreambot/GameTickListener.md"
+    },
+    {
+      "path": "dreambot/HitSplatListener.md"
+    },
+    {
+      "path": "dreambot/HumanMouseListener.md"
+    },
+    {
+      "path": "dreambot/ItemContainerListener.md"
+    },
+    {
+      "path": "dreambot/LoginListener.md"
+    },
+    {
+      "path": "dreambot/MenuRowListener.md"
+    },
+    {
+      "path": "dreambot/PaintListener.md"
+    },
+    {
+      "path": "dreambot/ProjectileListener.md"
+    },
+    {
+      "path": "dreambot/RSScriptEventListener.md"
+    },
+    {
+      "path": "dreambot/RegionLoadListener.md"
+    },
+    {
+      "path": "dreambot/RuneScriptListener.md"
+    },
+    {
+      "path": "dreambot/SpawnListener.md"
+    },
+    {
+      "path": "dreambot/VarListener.md"
+    },
+    {
+      "path": "dreambot/WidgetEventListener.md"
+    },
+    {
+      "path": "dreambot/LocalLoader.md"
+    },
+    {
+      "path": "dreambot/NetworkLoader.md"
+    },
+    {
+      "path": "dreambot/AbstractScript.md"
+    },
+    {
+      "path": "dreambot/Category.md"
+    },
+    {
+      "path": "dreambot/State.md"
+    },
+    {
+      "path": "dreambot/ScriptManager.md"
+    },
+    {
+      "path": "dreambot/TaskNode.md"
+    },
+    {
+      "path": "dreambot/RunningTime.md"
+    },
+    {
+      "path": "dreambot/ScriptStop.md"
+    },
+    {
+      "path": "dreambot/SkillBased.md"
+    },
+    {
+      "path": "dreambot/StopCondition.md"
+    },
+    {
+      "path": "dreambot/ScheduleSettings.md"
+    },
+    {
+      "path": "dreambot/ScheduledScript.md"
+    },
+    {
+      "path": "dreambot/ScriptSchedule.md"
+    },
+    {
+      "path": "dreambot/ScriptScheduler.md"
+    },
+    {
+      "path": "dreambot/CacheSettings.md"
+    },
+    {
+      "path": "dreambot/ScriptSettings.md"
+    },
+    {
+      "path": "dreambot/Condition.md"
+    },
+    {
+      "path": "dreambot/ItemContainerListener.md"
+    },
+    {
+      "path": "dreambot/AccountManager.md"
+    },
+    {
+      "path": "dreambot/ColorPicker.md"
+    },
+    {
+      "path": "dreambot/Hash.md"
+    },
+    {
+      "path": "dreambot/ISAACCipher.md"
+    },
+    {
+      "path": "dreambot/Images.md"
+    },
+    {
+      "path": "dreambot/InventoryMonitor.md"
+    },
+    {
+      "path": "dreambot/LogType.md"
+    },
+    {
+      "path": "dreambot/Logger.md"
+    },
+    {
+      "path": "dreambot/NodeContainerUtilities.md"
+    },
+    {
+      "path": "dreambot/ShiftKeys.md"
+    },
+    {
+      "path": "dreambot/Sleep.md"
+    },
+    {
+      "path": "dreambot/StatusBar.md"
+    },
+    {
+      "path": "dreambot/Timer.md"
+    },
+    {
+      "path": "dreambot/Vector.md"
+    },
+    {
+      "path": "dreambot/Node.md"
+    },
+    {
+      "path": "dreambot/CacheNode.md"
+    },
+    {
+      "path": "dreambot/MessageNode.md"
+    },
+    {
+      "path": "dreambot/NodeSub.md"
+    },
+    {
+      "path": "dreambot/NodeWrapper.md"
+    },
+    {
+      "path": "dreambot/RenderableNode.md"
+    },
+    {
+      "path": "dreambot/GraphicsObject.md"
+    },
+    {
+      "path": "dreambot/ModelWrapper.md"
+    },
+    {
+      "path": "dreambot/NpcOverride.md"
+    },
+    {
+      "path": "dreambot/Projectile.md"
+    },
+    {
+      "path": "dreambot/SpotAnimation.md"
+    },
+    {
+      "path": "dreambot/Viewport.md"
+    },
+    {
+      "path": "dreambot/RSAction.md"
+    },
+    {
+      "path": "dreambot/NameComposite.md"
+    },
+    {
+      "path": "dreambot/PlayerComposite.md"
+    },
+    {
+      "path": "dreambot/Interactable.md"
+    },
+    {
+      "path": "dreambot/AnimableGameObject.md"
+    },
+    {
+      "path": "dreambot/BoundaryObject.md"
+    },
+    {
+      "path": "dreambot/Character.md"
+    },
+    {
+      "path": "dreambot/Entity.md"
+    },
+    {
+      "path": "dreambot/FloorDecoration.md"
+    },
+    {
+      "path": "dreambot/GameObject.md"
+    },
+    {
+      "path": "dreambot/Identifiable.md"
+    },
+    {
+      "path": "dreambot/Locatable.md"
+    },
+    {
+      "path": "dreambot/Model.md"
+    },
+    {
+      "path": "dreambot/NPC.md"
+    },
+    {
+      "path": "dreambot/Player.md"
+    },
+    {
+      "path": "dreambot/SceneObject.md"
+    },
+    {
+      "path": "dreambot/Verified.md"
+    },
+    {
+      "path": "dreambot/WalkingQueueSpeed.md"
+    },
+    {
+      "path": "dreambot/WallObject.md"
+    },
+    {
+      "path": "dreambot/Direction.md"
+    },
+    {
+      "path": "dreambot/HealthBar.md"
+    },
+    {
+      "path": "dreambot/HealthBarComposite.md"
+    },
+    {
+      "path": "dreambot/HealthBarData.md"
+    },
+    {
+      "path": "dreambot/GroundItem.md"
+    },
+    {
+      "path": "dreambot/Item.md"
+    },
+    {
+      "path": "dreambot/ItemLayer.md"
+    },
+    {
+      "path": "dreambot/CollisionMap.md"
+    },
+    {
+      "path": "dreambot/Region.md"
+    },
+    {
+      "path": "dreambot/TileMap.md"
+    },
+    {
+      "path": "dreambot/TileReference.md"
+    },
+    {
+      "path": "dreambot/MenuRowBuilder.md"
+    },
+    {
+      "path": "dreambot/MenuRowQueue.md"
+    },
+    {
+      "path": "dreambot/Message.md"
+    },
+    {
+      "path": "dreambot/MessageType.md"
+    },
+    {
+      "path": "dreambot/GameMenu.md"
+    },
+    {
+      "path": "dreambot/Menu.md"
+    },
+    {
+      "path": "dreambot/MenuRow.md"
+    },
+    {
+      "path": "dreambot/WidgetChild.md"
+    },
+    {
+      "path": "dreambot/Instance.md"
+    }
+  ]
+}
